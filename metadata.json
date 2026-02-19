@@ -1,0 +1,8 @@
+{
+  "name": "ConstructFlow",
+  "description": "A comprehensive Construction Management Platform for Desktop and Mobile, featuring modules for Material, Labour, Issues, and Petty Cash management.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
